@@ -1,0 +1,6 @@
+{
+  "token": "TOKEN_HERE",
+  "prefixes": ["!", "-"],
+  "adminRole": "Admin",
+  "ticketChannelName": "tickets"
+}
